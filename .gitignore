@@ -1,0 +1,24 @@
+# R-specific files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Data files
+/3_Analysis/0_Var/
+/3_Analysis/1_Dataset/
+*.csv
+*.xlsx
+*.rds
+
+# Output files
+/0_文献_For_SYF/
+/1_Manuscript/
+/2_Output/
+/3_Analysis/2_Output/
+
+# Temporary files
+*.tmp
+*.log
+
+# zip files
+*.zip
